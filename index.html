@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CostoRuta – Política de privacidad</title>
+<meta name="claude:search" content="Política de privacidad de CostoRuta, una app gratuita para repartidores que calcula el costo por kilómetro. Explica qué datos quedan en el teléfono, cuáles se envían a servicios externos y cuáles se publican, y cómo pedir el borrado. Documento legal en español con un resumen visual en tres columnas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE formal, claro, sin letra chica
+   IDEA una hoja de ruta: tu dato sale del teléfono solo en paradas concretas
+   PICTURE tres columnas: queda en el teléfono / viaja para funcionar / se publica
+   COLOUR azul CostoRuta #0D47A1 en la banda, blanco, ámbar #FFB300 para lo publicado
+   TYPE Figtree 800 títulos + Figtree texto
+   LAYOUT banda azul con título y resumen; debajo las tres columnas; luego texto en una columna de 70ch */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1420);--ink:light-dark(#14181f,#e7ecf4);--mute:light-dark(#4a5363,#a8b2c2);--blue:#0D47A1;--band:light-dark(#0D47A1,#0a2a5c);--amber:#FFB300;--card:light-dark(#f3f6fb,#151d2b);--line:light-dark(#d9e0ea,#26324a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+header{background:var(--band);color:#fff}
+header h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px;font-weight:800;text-wrap:balance}
+header p{margin:0;max-width:62ch;font-size:17px;color:#dfe8ff}
+header .meta{margin-top:14px;font-size:14px;color:#b9cbf2}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:-28px}
+.col{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 8px}
+.col h2{font-size:18px;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+.col .sub{color:var(--mute);font-size:14px;margin:0 0 10px}
+.col ul{margin:0;padding-left:18px}.col li{margin-bottom:8px}
+.dot{width:14px;height:14px;border-radius:50%;flex:none;border:3px solid var(--blue);background:var(--bg)}
+.dot.go{background:var(--blue)}.dot.pub{background:var(--amber);border-color:var(--amber)}
+.route{height:6px;background:linear-gradient(90deg,var(--blue) 0 66%,var(--amber) 66%);border-radius:3px;margin:22px 0 0}
+nav{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:15px;margin:28px 0 0}
+nav a{color:light-dark(#0D47A1,#9ec2ff);text-decoration:none;padding:6px 0}
+nav a:hover{text-decoration:underline}
+main{max-width:70ch;margin:0 auto}
+main h2{font-size:24px;line-height:1.2;margin:40px 0 10px;letter-spacing:-.01em}
+main h3{font-size:17px;margin:22px 0 6px}
+main p,main li{color:var(--ink)}
+main a{color:light-dark(#0D47A1,#9ec2ff)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute)}
+.note{background:var(--card);border-left:4px solid var(--amber);padding:12px 16px;border-radius:6px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+html{scroll-padding-top:20px}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr);margin-top:-20px}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-weight:600;color:var(--mute);font-size:13px}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <h1>Política de privacidad de CostoRuta</h1>
+    <p>CostoRuta te ayuda a saber cuánto te cuesta cada kilómetro. Para eso usa pocos datos, guarda casi todo en tu teléfono y nunca vende tu información.</p>
+    <p class="meta">Vigente desde el 8 de diciembre de 2026 · Actualizada el 30 de diciembre de 2026 · Aplica a la app CostoRuta para Android</p>
+    <div class="route" aria-hidden="true"></div>
+  </div>
+</header>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="cols">
+      <div class="col">
+        <h2><span class="dot"></span>Queda en tu teléfono</h2>
+        <p class="sub">No sale del dispositivo</p>
+        <ul>
+          <li>Tu vehículo, consumos y costos</li>
+          <li>Recorridos GPS de cada jornada</li>
+          <li>Historial de jornadas y entregas, y lo que anotás que cobraste en cada una</li>
+          <li>Mapas descargados sin conexión</li>
+          <li>Registro de errores (solo lo compartís si querés)</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h2><span class="dot go"></span>Viaja para funcionar</h2>
+        <p class="sub">Se envía solo lo necesario</p>
+        <ul>
+          <li>Ubicación aproximada, para saber tu zona y los precios de combustible</li>
+          <li>Direcciones que buscás y puntos de una ruta, para calcularla</li>
+          <li>Tu cuenta de Google, si elegís iniciar sesión</li>
+          <li>Datos de uso anónimos, para mejorar la app</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h2><span class="dot pub"></span>Se publica</h2>
+        <p class="sub">Solo si vos lo enviás</p>
+        <ul>
+          <li>Los precios de combustible que reportás en una estación, para que otros repartidores los vean</li>
+          <li>Las tarifas de peajes que cargás con la sesión iniciada, para que otros repartidores las vean</li>
+          <li>No se muestra tu nombre ni tu correo</li>
+        </ul>
+      </div>
+    </div>
+    <nav class="scroll" aria-label="Secciones">
+      <a href="#quien">Quién es responsable</a>
+      <a href="#datos">Qué datos y para qué</a>
+      <a href="#terceros">Servicios externos</a>
+      <a href="#permisos">Permisos</a>
+      <a href="#conservacion">Cuánto tiempo</a>
+      <a href="#borrar">Borrar tus datos</a>
+      <a href="#derechos">Tus derechos</a>
+      <a href="#seguridad">Seguridad</a>
+      <a href="#menores">Menores</a>
+      <a href="#cambios">Cambios</a>
+    </nav>
+  </div>
+</section>
+
+<main class="band" style="padding-top:0">
+  <h2 id="quien">Quién es responsable</h2>
+  <p>CostoRuta es una app gratuita hecha por un desarrollador independiente de Argentina. El responsable de los datos es quien figura como desarrollador de CostoRuta en Google Play. Para cualquier consulta sobre privacidad, escribí al correo de contacto que aparece en la ficha de la app en Google Play.</p>
+
+  <h2 id="datos">Qué datos usamos y para qué</h2>
+  <h3>Datos que cargás vos</h3>
+  <p>Vehículo, combustible, consumo, seguros, gastos fijos (patente, cuotas, monotributo), mantenimiento, lugares guardados, jornadas y lo que anotás que cobraste. Se guardan en tu teléfono; lo cobrado no se copia a la nube. Si iniciás sesión con Google, tus lugares y rutas guardadas también se copian a tu cuenta en la nube para que no los pierdas al cambiar de teléfono. Solo vos podés verlos.</p>
+  <h3>Ubicación</h3>
+  <p>Durante una jornada la app registra tu recorrido con el GPS para medir los kilómetros, incluso con la pantalla apagada (verás una notificación fija mientras eso pasa). El recorrido se guarda solo en tu teléfono. Además, la app envía tu ubicación aproximada a servicios de mapas para saber en qué provincia y localidad estás, mostrar los precios de combustible de tu zona y calcular rutas. No guardamos un historial de tu ubicación en ningún servidor propio.</p>
+  <h3>Cuenta de Google (opcional)</h3>
+  <p>Podés usar la app sin cuenta. Si iniciás sesión, recibimos tu nombre, correo e identificador de usuario a través de Firebase Authentication de Google. Los usamos solo para identificar tu cuenta y proteger tus datos guardados.</p>
+  <h3>Precios de combustible que reportás</h3>
+  <p>Si informás el precio de una estación, se guarda: la estación, la provincia, el tipo de combustible, el precio, la fecha y un identificador interno de tu cuenta. Los precios se muestran a todos los usuarios junto al precio oficial. Tu nombre y tu correo no se muestran. El identificador se usa para que cada persona cuente una sola vez y para evitar abusos.</p>
+  <h3>Tarifas de peajes que reportás</h3>
+  <p>Si cargás o corregís la tarifa de un peaje con la sesión de Google iniciada, se guarda: el peaje (su nombre y su ubicación, no la tuya), la categoría del vehículo, la tarifa, la fecha y un identificador interno de tu cuenta. Las tarifas se muestran a todos los usuarios. Tu nombre y tu correo no se muestran. Sin sesión, la tarifa queda solo en tu teléfono.</p>
+  <h3>Datos de uso y del dispositivo</h3>
+  <p>Usamos Firebase Analytics para entender qué partes de la app se usan y detectar problemas. Recoge datos como el modelo del teléfono, la versión de Android, el país, eventos de uso de la app y un identificador de instalación. Puede incluir el identificador de publicidad del dispositivo, si está disponible. No lo usamos para mostrarte publicidad.</p>
+  <h3>Lo que no hacemos</h3>
+  <ul>
+    <li>No vendemos ni alquilamos tus datos.</li>
+    <li>No leemos tus contactos, fotos, mensajes ni archivos.</li>
+    <li>Hoy la app no muestra publicidad. Si eso cambia, actualizaremos esta política antes.</li>
+  </ul>
+
+  <h2 id="terceros">Servicios externos que usa la app</h2>
+  <p>Cada servicio recibe solo lo necesario para su tarea y tiene su propia política de privacidad.</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Servicio</th><th>Qué recibe</th><th>Para qué</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Servicio">Google Firebase (Authentication, Firestore, Analytics)</td><td data-l="Qué recibe">Cuenta, lugares y rutas guardados, precios y tarifas de peajes reportados, datos de uso</td><td data-l="Para qué">Inicio de sesión, copia en la nube, precios comunitarios, estadísticas</td></tr>
+      <tr><td data-l="Servicio">AUSA (Autopistas Urbanas)</td><td data-l="Qué recibe">Solo la consulta a su página pública de tarifas (como cualquier navegador: dirección IP). No recibe tu ubicación ni tu ruta</td><td data-l="Para qué">Leer las tarifas oficiales de sus peajes, una vez por día como máximo</td></tr>
+      <tr><td data-l="Servicio">AUBASA (Autopistas de Buenos Aires)</td><td data-l="Qué recibe">Solo la consulta a su página pública de tarifas (como cualquier navegador: dirección IP). No recibe tu ubicación ni tu ruta</td><td data-l="Para qué">Saber si publicó tarifas nuevas, una vez por día como máximo</td></tr>
+      <tr><td data-l="Servicio">Google Play (actualizaciones)</td><td data-l="Qué recibe">Lo que Google Play ya usa para instalar apps en tu teléfono. CostoRuta no le envía datos propios</td><td data-l="Para qué">Saber si hay una versión nueva y descargarla desde la app</td></tr>
+      <tr><td data-l="Servicio">Mapbox</td><td data-l="Qué recibe">Puntos de origen, paradas y destino</td><td data-l="Para qué">Calcular rutas por calles y los peajes que cruzan</td></tr>
+      <tr><td data-l="Servicio">Georef (Gobierno de Argentina)</td><td data-l="Qué recibe">Ubicación aproximada y direcciones buscadas</td><td data-l="Para qué">Saber tu zona y buscar direcciones</td></tr>
+      <tr><td data-l="Servicio">Photon (Komoot, datos de OpenStreetMap)</td><td data-l="Qué recibe">Ubicación aproximada y direcciones buscadas</td><td data-l="Para qué">Buscar direcciones cuando Georef no responde</td></tr>
+      <tr><td data-l="Servicio">Nominatim (Fundación OpenStreetMap)</td><td data-l="Qué recibe">Ubicación aproximada y direcciones buscadas</td><td data-l="Para qué">Buscar direcciones cuando Georef y Photon no responden</td></tr>
+      <tr><td data-l="Servicio">Google (links de Google Maps)</td><td data-l="Qué recibe">El link corto que pegás en el buscador</td><td data-l="Para qué">Obtener la dirección del lugar compartido. Solo si pegás un link</td></tr>
+      <tr><td data-l="Servicio">Argly</td><td data-l="Qué recibe">Solo la provincia</td><td data-l="Para qué">Obtener precios oficiales de combustible</td></tr>
+      <tr><td data-l="Servicio">Proveedor de mapas base</td><td data-l="Qué recibe">La zona del mapa que estás viendo</td><td data-l="Para qué">Mostrar el mapa</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Algunos de estos servicios pueden procesar datos fuera de Argentina, por ejemplo en Estados Unidos o la Unión Europea, con las protecciones que exige cada uno.</p>
+
+  <h2 id="permisos">Permisos que pide la app</h2>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Permiso</th><th>Para qué</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Permiso">Ubicación precisa y aproximada</td><td data-l="Para qué">Medir kilómetros, centrar el mapa y conocer tu zona</td></tr>
+      <tr><td data-l="Permiso">Servicio en primer plano con ubicación</td><td data-l="Para qué">Seguir midiendo la jornada con la pantalla apagada</td></tr>
+      <tr><td data-l="Permiso">Notificaciones</td><td data-l="Para qué">Mostrar que la jornada está en curso</td></tr>
+      <tr><td data-l="Permiso">Internet y estado de la red</td><td data-l="Para qué">Precios, rutas, búsqueda de direcciones y copia en la nube</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Podés negar o quitar cualquier permiso desde los ajustes de Android. Algunas funciones dejarán de estar disponibles.</p>
+
+  <h2 id="conservacion">Cuánto tiempo guardamos los datos</h2>
+  <ul>
+    <li>Datos en tu teléfono: hasta que los borres o desinstales la app.</li>
+    <li>Lugares y rutas en la nube: mientras tengas la cuenta, o hasta que pidas borrarlos.</li>
+    <li>Precios reportados: se usan durante 15 días para calcular el precio comunitario. Después quedan como registro histórico, hasta que pidas borrarlos.</li>
+    <li>Tarifas de peajes reportadas: se usan durante 120 días para calcular la tarifa comunitaria. Después quedan como registro histórico, hasta que pidas borrarlas.</li>
+    <li>Datos de uso de Firebase Analytics: según el plazo configurado en Firebase, de hasta 14 meses.</li>
+  </ul>
+
+  <h2 id="borrar">Cómo borrar tus datos</h2>
+  <p><strong>En tu teléfono:</strong> en Android, abrí Ajustes, Aplicaciones, CostoRuta, Almacenamiento y tocá Borrar datos. También se borran al desinstalar la app.</p>
+  <p><strong>Desde la app:</strong> abrí la pestaña <strong>Vehículo</strong>, bajá hasta <strong>Mi cuenta</strong> y tocá <strong>Borrar mi cuenta</strong> (también está en Ruta → Mis destinos). La app te pide confirmar y volver a elegir tu cuenta de Google. Se borran al instante tu cuenta de CostoRuta, tus lugares y rutas en la nube y los precios y tarifas de peajes que reportaste. Podés elegir borrar también lo guardado en el teléfono.</p>
+  <p><strong>Sin la app:</strong> si ya no la tenés instalada, escribí al correo de contacto de la ficha de Google Play con el asunto “Borrar mi cuenta de CostoRuta”, desde el correo de tu cuenta de Google. Lo hacemos en un plazo máximo de 30 días y te avisamos cuando esté listo.</p>
+
+  <h2 id="derechos">Tus derechos</h2>
+  <p>Según la Ley 25.326 de Protección de Datos Personales de Argentina, podés pedir acceso, rectificación, actualización o supresión de tus datos, de forma gratuita, escribiendo al correo de contacto. Respondemos dentro de los plazos legales.</p>
+  <p class="note">La Agencia de Acceso a la Información Pública, como órgano de control de la Ley 25.326, atiende las denuncias y reclamos de quienes vean afectados sus derechos por incumplimiento de las normas vigentes sobre protección de datos personales.</p>
+
+  <h2 id="seguridad">Seguridad</h2>
+  <p>Las comunicaciones de la app viajan cifradas (HTTPS). Los datos en la nube están protegidos con reglas que solo permiten a cada usuario leer y modificar lo suyo; los precios y tarifas de peajes reportados son de lectura pública pero cada persona solo puede escribir los propios. Ningún sistema es infalible, pero tomamos medidas razonables para proteger tu información.</p>
+
+  <h2 id="menores">Menores de edad</h2>
+  <p>CostoRuta está pensada para personas adultas que trabajan con su vehículo. No está dirigida a menores de 13 años y no recogemos a sabiendas datos de menores.</p>
+
+  <h2 id="cambios">Cambios en esta política</h2>
+  <p>Si cambiamos algo importante, lo avisaremos en la app y actualizaremos la fecha de vigencia de esta página.</p>
+</main>
+
+<footer class="band">
+  <div class="wrap">CostoRuta · App gratuita para repartidores de Argentina · Política de privacidad vigente desde el 8 de diciembre de 2026 · Actualizada el 30 de diciembre de 2026</div>
+</footer>
+</body>
+</html>
