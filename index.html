@@ -56,7 +56,7 @@ html{scroll-padding-top:20px}
   <div class="wrap">
     <h1>Política de privacidad de CostoRuta</h1>
     <p>CostoRuta te ayuda a saber cuánto te cuesta cada kilómetro. Para eso usa pocos datos, guarda casi todo en tu teléfono y nunca vende tu información.</p>
-    <p class="meta">Vigente desde el 8 de diciembre de 2026 · Actualizada el 31 de diciembre de 2026 · Aplica a la app CostoRuta para Android</p>
+    <p class="meta">Vigente desde el 8 de diciembre de 2026 · Actualizada el 2 de enero de 2027 · Aplica a la app CostoRuta para Android</p>
     <div class="route" aria-hidden="true"></div>
   </div>
 </header>
@@ -68,9 +68,8 @@ html{scroll-padding-top:20px}
         <h2><span class="dot"></span>Queda en tu teléfono</h2>
         <p class="sub">No sale del dispositivo</p>
         <ul>
-          <li>Tu vehículo, consumos y costos</li>
           <li>Recorridos GPS de cada jornada</li>
-          <li>Historial de jornadas y entregas, y lo que anotás que cobraste en cada una</li>
+          <li>Sin sesión de Google: tu vehículo, costos, cargas e historial</li>
           <li>Mapas descargados sin conexión</li>
           <li>Registro de errores (solo lo compartís si querés)</li>
         </ul>
@@ -81,7 +80,7 @@ html{scroll-padding-top:20px}
         <ul>
           <li>Ubicación aproximada, para saber tu zona y los precios de combustible</li>
           <li>Direcciones que buscás y puntos de una ruta, para calcularla</li>
-          <li>Tu cuenta de Google, si elegís iniciar sesión</li>
+          <li>Tu cuenta de Google, si elegís iniciar sesión, y con ella la copia de tu configuración, cargas e historial (solo vos la ves)</li>
           <li>Datos de uso anónimos, para mejorar la app</li>
         </ul>
       </div>
@@ -116,7 +115,7 @@ html{scroll-padding-top:20px}
 
   <h2 id="datos">Qué datos usamos y para qué</h2>
   <h3>Datos que cargás vos</h3>
-  <p>Vehículo, combustible, consumo, seguros, gastos fijos (patente, cuotas, monotributo), mantenimiento, lugares guardados, jornadas y lo que anotás que cobraste. Se guardan en tu teléfono; lo cobrado no se copia a la nube. Si iniciás sesión con Google, tus lugares y rutas guardadas también se copian a tu cuenta en la nube para que no los pierdas al cambiar de teléfono. Solo vos podés verlos.</p>
+  <p>Vehículo, combustible, consumo, seguros, gastos fijos (patente, cuotas, monotributo), mantenimiento, lugares guardados, jornadas y lo que anotás que cobraste. Se guardan en tu teléfono. Si iniciás sesión con Google, también se copian a tu cuenta en la nube para que no los pierdas al cambiar de teléfono o borrar la app: la configuración (vehículo, precios, gastos fijos, tarifa mínima), las cargas de combustible (fecha, kilómetros, litros y lo que pagaste), el historial de jornadas y viajes (fecha, kilómetros, horas, costos, entregas y lo que anotaste que cobraste) y tus lugares y rutas guardadas. Del historial se copian solo los totales, nunca el recorrido GPS. Solo vos podés verlos.</p>
   <h3>Ubicación</h3>
   <p>Durante una jornada la app registra tu recorrido con el GPS para medir los kilómetros, incluso con la pantalla apagada (verás una notificación fija mientras eso pasa). El recorrido se guarda solo en tu teléfono. Además, la app envía tu ubicación aproximada a servicios de mapas para saber en qué provincia y localidad estás, mostrar los precios de combustible de tu zona y calcular rutas. No guardamos un historial de tu ubicación en ningún servidor propio.</p>
   <h3>Cuenta de Google (opcional)</h3>
@@ -140,7 +139,7 @@ html{scroll-padding-top:20px}
   <table class="stack">
     <thead><tr><th>Servicio</th><th>Qué recibe</th><th>Para qué</th></tr></thead>
     <tbody>
-      <tr><td data-l="Servicio">Google Firebase (Authentication, Firestore, Analytics)</td><td data-l="Qué recibe">Cuenta, lugares y rutas guardados, precios y tarifas de peajes reportados, datos de uso</td><td data-l="Para qué">Inicio de sesión, copia en la nube, precios comunitarios, estadísticas</td></tr>
+      <tr><td data-l="Servicio">Google Firebase (Authentication, Firestore, Analytics)</td><td data-l="Qué recibe">Cuenta; si iniciás sesión, tu configuración, cargas, historial (sin recorridos GPS), lugares y rutas; precios y tarifas de peajes reportados; datos de uso</td><td data-l="Para qué">Inicio de sesión, copia en la nube, precios comunitarios, estadísticas</td></tr>
       <tr><td data-l="Servicio">AUSA (Autopistas Urbanas)</td><td data-l="Qué recibe">Solo la consulta a su página pública de tarifas (como cualquier navegador: dirección IP). No recibe tu ubicación ni tu ruta</td><td data-l="Para qué">Leer las tarifas oficiales de sus peajes, una vez por día como máximo</td></tr>
       <tr><td data-l="Servicio">AUBASA (Autopistas de Buenos Aires)</td><td data-l="Qué recibe">Solo la consulta a su página pública de tarifas (como cualquier navegador: dirección IP). No recibe tu ubicación ni tu ruta</td><td data-l="Para qué">Saber si publicó tarifas nuevas, una vez por día como máximo</td></tr>
       <tr><td data-l="Servicio">Firebase Cloud Messaging (Google)</td><td data-l="Qué recibe">Un identificador del teléfono para poder enviarle avisos. Es anónimo: no incluye tu nombre, tu correo ni tu ubicación</td><td data-l="Para qué">Avisarte de versiones nuevas y cambios importantes (pocos avisos, nunca publicidad)</td></tr>
@@ -174,7 +173,7 @@ html{scroll-padding-top:20px}
   <h2 id="conservacion">Cuánto tiempo guardamos los datos</h2>
   <ul>
     <li>Datos en tu teléfono: hasta que los borres o desinstales la app.</li>
-    <li>Lugares y rutas en la nube: mientras tengas la cuenta, o hasta que pidas borrarlos.</li>
+    <li>Configuración, cargas, historial, lugares y rutas en la nube: mientras tengas la cuenta, o hasta que pidas borrarlos. Lo que borrás en la app queda marcado como borrado.</li>
     <li>Precios reportados: se usan durante 15 días para calcular el precio comunitario. Después quedan como registro histórico, hasta que pidas borrarlos.</li>
     <li>Tarifas de peajes reportadas: se usan durante 120 días para calcular la tarifa comunitaria. Después quedan como registro histórico, hasta que pidas borrarlas.</li>
     <li>Datos de uso de Firebase Analytics: según el plazo configurado en Firebase, de hasta 14 meses.</li>
@@ -182,7 +181,7 @@ html{scroll-padding-top:20px}
 
   <h2 id="borrar">Cómo borrar tus datos</h2>
   <p><strong>En tu teléfono:</strong> en Android, abrí Ajustes, Aplicaciones, CostoRuta, Almacenamiento y tocá Borrar datos. También se borran al desinstalar la app.</p>
-  <p><strong>Desde la app:</strong> abrí la pestaña <strong>Vehículo</strong>, bajá hasta <strong>Mi cuenta</strong> y tocá <strong>Borrar mi cuenta</strong> (también está en Ruta → Mis destinos). La app te pide confirmar y volver a elegir tu cuenta de Google. Se borran al instante tu cuenta de CostoRuta, tus lugares y rutas en la nube y los precios y tarifas de peajes que reportaste. Podés elegir borrar también lo guardado en el teléfono.</p>
+  <p><strong>Desde la app:</strong> abrí la pestaña <strong>Vehículo</strong>, bajá hasta <strong>Mi cuenta</strong> y tocá <strong>Borrar mi cuenta</strong> (también está en Ruta → Mis destinos). La app te pide confirmar y volver a elegir tu cuenta de Google. Se borran al instante tu cuenta de CostoRuta, todo lo copiado en la nube (configuración, cargas, historial, lugares y rutas) y los precios y tarifas de peajes que reportaste. Podés elegir borrar también lo guardado en el teléfono.</p>
   <p><strong>Sin la app:</strong> si ya no la tenés instalada, escribí al correo de contacto de la ficha de Google Play con el asunto “Borrar mi cuenta de CostoRuta”, desde el correo de tu cuenta de Google. Lo hacemos en un plazo máximo de 30 días y te avisamos cuando esté listo.</p>
 
   <h2 id="derechos">Tus derechos</h2>
@@ -200,7 +199,7 @@ html{scroll-padding-top:20px}
 </main>
 
 <footer class="band">
-  <div class="wrap">CostoRuta · App gratuita para repartidores de Argentina · Política de privacidad vigente desde el 8 de diciembre de 2026 · Actualizada el 31 de diciembre de 2026</div>
+  <div class="wrap">CostoRuta · App gratuita para repartidores de Argentina · Política de privacidad vigente desde el 8 de diciembre de 2026 · Actualizada el 2 de enero de 2027</div>
 </footer>
 </body>
 </html>
